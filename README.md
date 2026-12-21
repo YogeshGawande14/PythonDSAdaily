@@ -77,6 +77,7 @@ This repository organizes solutions by fundamental data structures and the essen
 | ------- |
 | [0001-two-sum](https://github.com/YogeshGawande14/PythonDSAdaily/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/YogeshGawande14/PythonDSAdaily/tree/master/0169-majority-element) |
+| [0219-contains-duplicate-ii](https://github.com/YogeshGawande14/PythonDSAdaily/tree/master/0219-contains-duplicate-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/YogeshGawande14/PythonDSAdaily/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Hash Table
 |  |
@@ -84,6 +85,7 @@ This repository organizes solutions by fundamental data structures and the essen
 | [0001-two-sum](https://github.com/YogeshGawande14/PythonDSAdaily/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/YogeshGawande14/PythonDSAdaily/tree/master/0012-integer-to-roman) |
 | [0169-majority-element](https://github.com/YogeshGawande14/PythonDSAdaily/tree/master/0169-majority-element) |
+| [0219-contains-duplicate-ii](https://github.com/YogeshGawande14/PythonDSAdaily/tree/master/0219-contains-duplicate-ii) |
 ## String
 |  |
 | ------- |
@@ -111,6 +113,7 @@ This repository organizes solutions by fundamental data structures and the essen
 ## Sliding Window
 |  |
 | ------- |
+| [0219-contains-duplicate-ii](https://github.com/YogeshGawande14/PythonDSAdaily/tree/master/0219-contains-duplicate-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/YogeshGawande14/PythonDSAdaily/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Enumeration
 |  |
